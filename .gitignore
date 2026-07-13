@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pcap
+*.csv
+output/
+.vscode/
+.idea/
