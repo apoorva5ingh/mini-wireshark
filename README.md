@@ -67,7 +67,7 @@ mini-wireshark/
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mini-wireshark.git
+git clone https://github.com/apoorva5ingh/mini-wireshark.git
 
 cd mini-wireshark
 ```
@@ -256,7 +256,8 @@ output/
 
 # 📸 Screenshots
 
-Place screenshots inside
+<img width="1920" height="1077" alt="Screenshot_20260713_145653" src="https://github.com/user-attachments/assets/08489e51-1003-4458-ad5b-0738a8b8eecb" />
+
 
 ```
 screenshots/
@@ -273,9 +274,8 @@ screenshots/
 
 Then add them like this
 
-```markdown
-![Packet Capture](screenshots/capture.png)
-```
+
+
 
 ---
 
@@ -337,7 +337,7 @@ B.Tech Computer Science Engineering
 
 GitHub: https://github.com/apoorva5ingh
 
-LinkedIn: https://www.linkedin.com/in/apoorva5ingh/
+LinkedIn: https://www.linkedin.com/in/apoorvasingh24/
 
 ---
 
